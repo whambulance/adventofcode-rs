@@ -71,10 +71,9 @@ pub fn part2(input: &Vec<(i64, i64)>) -> u32 {
                 }
             }
 
-            for value in values {
-                println!("adding {num}");
-                count += value;
-            }
+            // for value in values {
+            //     count += value;
+            // }
         }
     }
 
