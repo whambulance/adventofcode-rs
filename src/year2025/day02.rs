@@ -38,7 +38,7 @@ pub fn part1(input: &Vec<(i64, i64)>) -> i64 {
 }
 
 pub fn part2(input: &Vec<(i64, i64)>) -> u32 {
-    let mut count: u32 = 0;
+    let count: u32 = 0;
 
     for (first, second) in input {
         for num in first.clone()..=second.clone() {
